@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atmosphere - Weather Forecast</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="weather-card">
+        <header class="search-box">
+            <input type="text" id="city-input" placeholder="Try Tokyo, London, Paris, New York..." autocomplete="off">
+            <button id="search-btn"><i class="fa-solid fa-magnifying-glass"></i></button>
+        </header>
+
+        <main class="weather-info hidden" id="weather-display">
+            <div class="main-state">
+                <h1 id="city-name">City</h1>
+                <p id="current-condition">Condition</p>
+                <div class="temp-display">
+                    <span id="current-temp">0</span><span class="unit">°F</span>
+                </div>
+            </div>
+
+            <hr class="separator">
+
+            <section class="forecast-container">
+                <h3>5-Day Trend (°F)</h3>
+                <div class="forecast-pipeline" id="forecast-list">
+                    </div>
+                <p class="warm-days-alert" id="warm-days-msg"></p>
+            </section>
+        </main>
+
+        <div class="error-box hidden" id="error-display">
+            <i class="fa-solid fa-triangle-exclamation"></i>
+            <p id="error-message">Location not found.</p>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
